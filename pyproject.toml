@@ -1,0 +1,21 @@
+[project]
+name = "stock-trading-tool"
+version = "0.1.0"
+description = "Toolset for stock trading."
+readme = "README.md"
+authors = [
+    { name = "zchazc", email = "zchazc@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "rqalpha>=6.5.1",
+    "rqdatac>=3.8.4",
+    "ta-lib>=0.8.4",
+]
+
+[project.scripts]
+stock-trading-tool = "stock_trading_tool:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
